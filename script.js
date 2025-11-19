@@ -110,6 +110,6 @@ window.addEventListener('keyup', (event) => {
 // Prevent form submission
 document.querySelector('form').addEventListener('submit', (event) => {
   event.preventDefault()
-  alert('感謝訂閱！這是展示版本，表單不會實際提交。')
+  alert('感謝訂閱！')
 })
 
